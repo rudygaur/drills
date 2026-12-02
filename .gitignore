@@ -1,1 +1,38 @@
+# OS
 .DS_Store
+
+# Project output
+output/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+
+# Tooling caches
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Spark / local data engineering artifacts
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Editors (keep shared .vscode/settings.json)
+.vscode/*
+!.vscode/settings.json
+.idea/
